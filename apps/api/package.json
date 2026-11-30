@@ -41,7 +41,7 @@
     "pg-boss": "12.38.2",
     "pino": "10.4.0",
     "pino-http": "11.0.0",
-    "posthog-node": "5.74.0",
+    "posthog-node": "6.0.6",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
     "sharp": "0.35.5",
